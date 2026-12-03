@@ -2437,7 +2437,7 @@ dependencies = [
 
 [[package]]
 name = "saps"
-version = "0.7.5"
+version = "0.7.6"
 dependencies = [
  "aide",
  "axum",
@@ -2502,7 +2502,7 @@ dependencies = [
 
 [[package]]
 name = "saps-db-pool-macro"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "proc-macro2",
  "quote",

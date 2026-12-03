@@ -1,6 +1,6 @@
 [package]
 name = "saps"
-version = "0.7.5"
+version = "0.7.6"
 edition = "2024"
 description = "Core library for the SAP framework"
 license = "MIT"
@@ -54,7 +54,10 @@ web-sys = { workspace = true, optional = true }
 
 [features]
 default = ["server"]
-embedded_postgres = ["dep:postgresql_embedded", "dep:saps-db-embedded-pool-macro"]
+embedded_postgres = [
+    "dep:postgresql_embedded",
+    "dep:saps-db-embedded-pool-macro",
+]
 server = [
     "dep:include_dir",
     "dep:axum",
