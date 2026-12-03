@@ -1,0 +1,20 @@
+[book]
+title = "SAPS"
+description = "Svelte, Axum, Postgres and sqlx in one tested binary"
+authors = ["Maxwell"]
+language = "en"
+src = "src"
+
+[build]
+create-missing = false
+
+[output.html]
+site-url = "/sap/"
+git-repository-url = "https://github.com/kiokoio/sap"
+edit-url-template = "https://github.com/kiokoio/sap/edit/main/docs/{path}"
+default-theme = "light"
+preferred-dark-theme = "navy"
+
+# saps is not on the Rust playground, so a run button would only ever fail.
+[output.html.playground]
+runnable = false

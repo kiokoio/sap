@@ -28,3 +28,5 @@ target
 # Storybook scaffold (TMPDIR under frontend/web; avoids EXDEV on storybook init)
 .tmp/
 saps/README.md
+# mdBook output
+docs/book/
